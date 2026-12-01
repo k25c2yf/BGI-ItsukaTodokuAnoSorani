@@ -212,6 +212,6 @@ copy .\sysprg_big5\ipl._bp.big5 .\outputbig5\ipl._bp
 copy .\sysprg_big5\msgwndctrl._bp .\outputbig5
 copy .\sysprg_big5\userdata._bp .\outputbig5
 copy .\source\BitmapNameDB .\outputbig5\
-@echo copy .\BIG5PIC\*. .\outputbig5
+copy .\BIG5PIC .\outputbig5
 
 @pause
